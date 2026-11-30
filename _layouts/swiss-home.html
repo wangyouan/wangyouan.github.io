@@ -78,14 +78,7 @@
       <h3 class="swiss-section__subheading" data-lang-en="Published Work" data-lang-zh="已发表论文">Published Work</h3>
       {% for paper in site.data.publications %}
       <div class="swiss-card">
-        <div class="swiss-card__title">
-          {% if paper.url %}
-          <a href="{{ paper.url }}" target="_blank" rel="noopener" class="swiss-card__title-link">{{ paper.title }}</a>
-          {% else %}
-          {{ paper.title }}
-          {% endif %}
-        </div>
-        <div class="swiss-card__meta">{{ paper.journal }} ({{ paper.year }})</div>
+        {% include publication-heading.html %}
         {% if paper.coauthors %}
         <div class="swiss-card__coauthors">with {% include coauthors-link.html coauthors=paper.coauthors %}</div>
         {% endif %}

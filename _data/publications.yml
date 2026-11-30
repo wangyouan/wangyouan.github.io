@@ -65,21 +65,14 @@
     为理解环境监管的经济后果提供了新的微观机制视角，也对环境政策的精准施策具有重要的政策含义。
   doi: "10.1016/j.jcorpfin.2022.102252"
   detail_method_en: >
-    This paper empirically analyzes pollution abatement regulation within the context of the Clean Air Act
-    (CAA). We examine how firms' financial constraints interact with mandatory pollution abatement
-    requirements to shape R&D investment and capital expenditure decisions. The empirical framework uses
-    plant-level EPA emissions and enforcement data merged with Compustat financial data. Financial
-    constraints are measured using standard proxies including the KZ Index, firm size, dividend payout,
-    and credit ratings. The analysis exploits variation in the stringency of CAA nonattainment designations
-    across counties and over time to identify the causal effect of pollution abatement pressure on
-    investment outcomes, and then interacts this pressure with measures of financial constraints.
+    For each firm and year, we measure exposure to the Clean Air Act by the share of the firm's
+    plants that emit a regulated pollutant in a county designated as being in nonattainment for that
+    pollutant. We measure financial constraints using the frequency of constraint-related words
+    in firms' 10-K filings, following Bodnaruk, Loughran, and McDonald (2015). We compare how R&D
+    spending and capital expenditures respond to regulatory exposure for firms in the top and
+    bottom thirds of this index.
   detail_method_zh: >
-    本文在《清洁空气法》的监管框架下，实证分析了企业融资约束如何与强制性污染减排要求
-    相互作用，进而影响企业的研发投资与资本支出决策。研究使用工厂层面的EPA排放与执法数据，
-    与Compustat财务数据进行匹配。融资约束采用学术界常用的多个指标进行测度，包括KZ指数、
-    企业规模、股息支付和信用评级等。实证策略利用《清洁空气法》中各地区达标/未达标
-    （nonattainment）认定的差异及其跨时间变化来识别污染减排压力对企业投资的因果效应，
-    并在此基础上引入融资约束的交互项进行分析。
+    我们逐年计算每家企业受《清洁空气法》监管的工厂占其全部工厂的比例。如果一家工厂排放某种受管制的污染物，而所在县该项污染物的空气质量未达标，就将该厂计入分子。我们采用 Bodnaruk、Loughran 和 McDonald（2015）的指标，根据企业 10-K 年报中融资约束相关词语的出现频率衡量融资约束，并比较指数最高和最低两个三分位组的企业在监管压力变化后如何调整研发投入和资本支出。
   detail_results_en: >
     We find that financial constraints are a critical determinant of whether mandatory pollution abatement
     crowds out or stimulates firm investment. Financially unconstrained firms respond to increased
@@ -170,9 +163,11 @@
 
 - title: "Political Connections, Financial Constraints, and Corporate Taxation"
   journal: Journal of Financial and Quantitative Analysis
-  year: Online
+  year: 2026
+  publication_status: First View
   coauthors: Ke Na, Terry J. Shevlin, Zigan Wang
   url: "https://doi.org/10.1017/S0022109026103202"
+  doi: "10.1017/S0022109026103202"
   abstract: "We argue that the greater tax planning of politically connected firms depends critically on firms' financial conditions. After a plausibly exogenous increase in political connections, financially unconstrained firms increase their tax planning while constrained firms decrease it, as they obtain new external debt financing at lower costs."
   abstract_zh: "本文提出并验证了一个重要观点：有政治关联的企业在税收筹划方面的优势并非普遍存在，而是关键取决于企业的财务状况。借助政治关联的外生增加事件，研究发现：对于融资不受约束的企业，政治关联的提升使其能够更积极地进行税收筹划，有效降低实际税负；然而，对于融资受到严重约束的企业，政治关联反而导致其税收筹划程度的下降——这是因为这些企业通过政治关联获得了成本更低的外部债务融资，降低了对内部资金和税收节约的依赖，从而减少了避税动机。这一发现揭示了政治关联、融资约束与企业税收行为之间的复杂互动关系，丰富了政治经济学与公司金融交叉领域的研究。"
   detail_method_en: >

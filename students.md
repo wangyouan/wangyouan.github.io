@@ -2,8 +2,8 @@
 layout: swiss-page
 title: Join Us
 title_zh: 招生招聘
-subtitle: Prospective Students · Research Assistants · Visiting Scholars
-subtitle_zh: 招生招聘 · 研究助理 · 访问学者
+subtitle: Prospective Students · Research Assistants
+subtitle_zh: 学生招生 · 研究助理招募
 permalink: /students/
 ---
 

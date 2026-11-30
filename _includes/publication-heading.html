@@ -1,0 +1,8 @@
+<div class="swiss-card__title">
+  {% if paper.url %}
+  <a href="{{ paper.url }}" target="_blank" rel="noopener" class="swiss-card__title-link">{{ paper.title }}</a>
+  {% else %}
+  {{ paper.title }}
+  {% endif %}
+</div>
+<div class="swiss-card__meta">{{ paper.journal }} ({{ paper.year }}{% if paper.publication_status %}, {{ paper.publication_status }}{% endif %})</div>

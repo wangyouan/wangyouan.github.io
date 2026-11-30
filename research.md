@@ -11,8 +11,7 @@ permalink: /research/
 
 {% for paper in site.data.publications %}
 <div class="swiss-card" id="pub-{{ forloop.index }}">
-  <div class="swiss-card__title">{{ paper.title }}</div>
-  <div class="swiss-card__meta">{{ paper.journal }}{% if paper.year != 'forthcoming' %} ({{ paper.year }}){% else %} (forthcoming){% endif %}</div>
+  {% include publication-heading.html %}
   {% if paper.coauthors %}
   <div class="swiss-card__coauthors">with {% include coauthors-link.html coauthors=paper.coauthors %}</div>
   {% endif %}

@@ -33,8 +33,7 @@ permalink: /cv/
 <h3 style="margin:1.5rem 0 0.5rem;font-size:1.125rem;"><span data-lang-en="Published Papers" data-lang-zh="已发表论文">Published Papers</span></h3>
 {% for paper in site.data.publications %}
 <div class="swiss-card">
-  <div class="swiss-card__title">{{ paper.title }}</div>
-  <div class="swiss-card__meta">{{ paper.journal }}{% if paper.year != 'forthcoming' %} ({{ paper.year }}){% else %} (forthcoming){% endif %}</div>
+  {% include publication-heading.html %}
   {% if paper.coauthors %}<div class="swiss-card__coauthors">with {% include coauthors-link.html coauthors=paper.coauthors %}</div>{% endif %}
 </div>
 {% endfor %}
