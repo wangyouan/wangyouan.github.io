@@ -68,6 +68,7 @@ permalink: /research/
 {% for wp in site.data.working_papers %}
 <div class="swiss-card" id="wp-{{ forloop.index }}">
   <div class="swiss-card__title">{{ wp.title }}</div>
+  {% include paper-conference.html %}
   {% if wp.coauthors %}
   <div class="swiss-card__coauthors">with {% include coauthors-link.html coauthors=wp.coauthors %}</div>
   {% endif %}

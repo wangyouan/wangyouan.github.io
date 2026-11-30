@@ -103,7 +103,7 @@ This file serves as a permanent record and is not displayed on the homepage.
 ## 2023
 
 ### Publications
-- "Corporate Political Connections and Favorable Environmental Regulation" — Management Science (2023)
+- "Corporate Political Connections and Favorable Environmental Regulatory Enforcement" — Management Science (2023)
 - Co-authors: Amanda Heitz, Zigan Wang
 
 ### 2023 — CBCF Autumn Forum

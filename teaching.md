@@ -16,3 +16,9 @@ permalink: /teaching/
   {% endif %}
 </div>
 {% endfor %}
+
+<h2 class="swiss-section__heading" style="margin-top:3rem;"><span data-lang-en="Teaching Projects" data-lang-zh="教学研究项目">Teaching Projects</span></h2>
+<div class="swiss-course">
+  <div class="swiss-course__title"><a href="https://finance.xmu.edu.cn/info/1016/76954.htm"><span data-lang-en="Integrating Green Finance into the Undergraduate Financial Economics Curriculum" data-lang-zh="绿色金融赋能金融经济学课程思政的体系化建设与创新人才培养研究">Integrating Green Finance into the Undergraduate Financial Economics Curriculum</span></a></div>
+  <div class="swiss-course__meta"><span data-lang-en="Project lead · Xiamen University · 2025" data-lang-zh="项目负责人 · 厦门大学校级课程思政教学研究项目 · 2025 年">Project lead · Xiamen University · 2025</span></div>
+</div>

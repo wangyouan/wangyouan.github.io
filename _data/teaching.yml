@@ -55,3 +55,12 @@
   term_zh: 2025 秋季学期
   description: "Explores how machine learning and artificial intelligence can be applied in finance, with topics such as prediction, text analysis, financial data processing, and the broader interaction between AI and financial decision-making."
   description_zh: "探索机器学习与人工智能在金融中的应用，涵盖预测、文本分析、金融数据处理及AI与金融决策的交叉议题。"
+
+- course: "Advanced Financial Programming and Databases (Teaching Assistant)"
+  course_zh: "高级金融编程与数据库（助教）"
+  school: "Master of Finance in Financial Technology"
+  school_zh: "金融硕士（金融科技）"
+  university: "The University of Hong Kong"
+  university_zh: "香港大学"
+  term: "2021"
+  term_zh: "2021 年"

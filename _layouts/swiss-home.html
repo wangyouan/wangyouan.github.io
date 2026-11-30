@@ -63,6 +63,7 @@
     <section class="swiss-section">
       <h2 class="swiss-section__heading" data-lang-en="Employment" data-lang-zh="工作经历">Employment</h2>
       {% for entry in site.data.employment %}
+      {% if entry.cv_only %}{% continue %}{% endif %}
       <div class="swiss-item">
         <div class="swiss-item__left"><span data-lang-en="{{ entry.role }}" data-lang-zh="{{ entry.role_zh | default: entry.role }}">{{ entry.role }}</span></div>
         <div class="swiss-item__right">{{ entry.when }}</div>
@@ -85,10 +86,17 @@
       </div>
       {% endfor %}
 
+      <h3 class="swiss-section__subheading"><span data-lang-en="Selected Award" data-lang-zh="学术奖项">Selected Award</span></h3>
+      {% assign home_awards = site.data.awards | where: "show_on_home", true %}
+      {% for award in home_awards %}
+        {% include award-entry.html %}
+      {% endfor %}
+
       <h3 class="swiss-section__subheading" data-lang-en="Working Papers" data-lang-zh="工作论文">Working Papers</h3>
       {% for wp in site.data.working_papers %}
       <div class="swiss-card">
         <div class="swiss-card__title">{{ wp.title }}</div>
+        {% include paper-conference.html %}
         {% if wp.coauthors %}
         <div class="swiss-card__coauthors">with {% include coauthors-link.html coauthors=wp.coauthors %}</div>
         {% endif %}

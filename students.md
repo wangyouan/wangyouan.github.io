@@ -14,6 +14,8 @@ permalink: /students/
   I welcome students interested in empirical corporate finance, green finance, political economy, and AI applications in finance to join my research team. Ideal candidates should have solid programming skills (Python, Stata) and a strong foundation in econometrics. Please send your CV and a brief statement of research interests to wangyouan@xmu.edu.cn.
 </p>
 
+<p><span data-lang-en="As of April 2026, I had advised 18 master’s students, including four international students. Three had graduated." data-lang-zh="截至 2026 年 4 月，我累计指导了 18 名硕士生，其中包括 4 名国际学生。已有 3 名学生毕业。">As of April 2026, I had advised 18 master’s students, including four international students. Three had graduated.</span></p>
+
 <div class="swiss-card" style="margin-top:2rem;">
   <div class="swiss-card__title" style="font-size:1.05rem;" data-lang-en="Regarding Recommendation Letters" data-lang-zh="关于推荐信">Regarding Recommendation Letters</div>
   <p style="font-size:14px;color:var(--color-text-secondary);line-height:1.8;margin-top:8px;" data-lang-en="I can only provide a strong letter if you have performed well in my class, worked as my research assistant, or had other substantial academic interactions with me. If you need a recommendation letter, please contact me well in advance."

@@ -42,8 +42,14 @@ permalink: /cv/
 {% for wp in site.data.working_papers %}
 <div class="swiss-card">
   <div class="swiss-card__title">{{ wp.title }}</div>
+  {% include paper-conference.html %}
   {% if wp.coauthors %}<div class="swiss-card__coauthors">with {% include coauthors-link.html coauthors=wp.coauthors %}</div>{% endif %}
 </div>
+{% endfor %}
+
+<h2 class="swiss-section__heading" style="margin-top:3rem;"><span data-lang-en="Selected Awards" data-lang-zh="学术奖项">Selected Awards</span></h2>
+{% for award in site.data.awards %}
+{% include award-entry.html %}
 {% endfor %}
 
 <h2 class="swiss-section__heading" style="margin-top:3rem;"><span data-lang-en="Research Grants" data-lang-zh="科研项目">Research Grants</span></h2>

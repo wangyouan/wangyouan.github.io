@@ -1,0 +1,5 @@
+<div class="swiss-item">
+  <div class="swiss-item__left"><span data-lang-en="{{ award.title }}" data-lang-zh="{{ award.title_zh }}">{{ award.title }}</span></div>
+  <div class="swiss-item__right">{{ award.year }}</div>
+  <div class="swiss-item__sub"><span data-lang-en="{{ award.venue }}" data-lang-zh="{{ award.venue_zh }}">{{ award.venue }}</span>{% if award.paper %} · <em>{{ award.paper }}</em>{% endif %}</div>
+</div>

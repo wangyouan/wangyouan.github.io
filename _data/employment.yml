@@ -9,3 +9,17 @@
   org: WISE & School of Economics, Xiamen University
   org_zh: 王亚南经济研究院、经济学院，厦门大学
   when: Sep 2022 – Dec 2025
+
+- role: Research Assistant
+  role_zh: 研究助理
+  org: The University of Hong Kong
+  org_zh: 香港大学
+  when: Aug 2016 – Aug 2017
+  cv_only: true
+
+- role: System Test Engineer
+  role_zh: 系统测试工程师
+  org: TP-Link, Shenzhen
+  org_zh: 深圳普联技术有限公司
+  when: Jul 2012 – Jul 2015
+  cv_only: true
