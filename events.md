@@ -7,11 +7,10 @@ This file serves as a permanent record and is not displayed on the homepage.
 
 ## 2026
 
-### Dec 10–12 — 39th Australasian Finance and Banking Conference (AFBC 2026), Sydney (Planned)
+### Dec 10–12 — 39th Australasian Finance and Banking Conference (AFBC 2026), Sydney
 - **Role:** Presenter & Discussant
 - **Paper:** "Beyond Trade Exposure: The U.S.–China Trade War and East Asian CEO Turnover" (with Xintong Li)
-- **Session:** Session 2 — Corporate Finance: Equity and Bond Markets, Thursday 10 December, 3:30–5:30 PM AEDT
-- **Discussing:** "Share repurchases legalization and stock liquidity: International evidence" (Yichu Wang, Nottingham University Business School)
+- **Discussed:** "Share repurchases legalization and stock liquidity: International evidence" (Yichu Wang, Nottingham University Business School)
 - **Venue:** 39th Australasian Finance and Banking Conference (AFBC 2026), UNSW Business School, Sydney, Australia
 - **Host:** UNSW Business School (Convenor: Fariborz Moshirian)
 - **Date:** December 10–12, 2026 (PhD Forum: December 9)
