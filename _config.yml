@@ -12,6 +12,11 @@ description: Associate Professor of Finance, WISE & SOE, XMU.
 # URL of your avatar or profile pic (you could use your GitHub profile pic)
 avatar: /images/xmu.png
 
+# Toggle visibility of the "Join Us" (RA recruitment) navigation link.
+# To restore Join Us later: set show_join_us: true AND remove/comment out
+# "students.md" under exclude below.
+show_join_us: false
+
 #
 # Flags below are optional
 #
@@ -88,5 +93,6 @@ exclude:
   - LICENSE
   - README.md
   - notebooks
+  - students.md # Temporarily hidden (not recruiting RAs); remove with show_join_us: true to restore
 
 # Using custom Swiss Modernism theme (no external theme dependency)

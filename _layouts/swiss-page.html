@@ -18,7 +18,10 @@
         <a href="/" class="swiss-header__link" data-lang-en="Bio" data-lang-zh="主页">Bio</a>
         <a href="/research/" class="swiss-header__link {% if page.url == '/research/' %}active{% endif %}" data-lang-en="Research" data-lang-zh="研究">Research</a>
         <a href="/teaching/" class="swiss-header__link {% if page.url == '/teaching/' %}active{% endif %}" data-lang-en="Teaching" data-lang-zh="教学">Teaching</a>
+        {% assign students_page = site.pages | where: "url", "/students/" | first %}
+        {% if site.show_join_us and students_page %}
         <a href="/students/" class="swiss-header__link {% if page.url == '/students/' %}active{% endif %}" data-lang-en="Join Us" data-lang-zh="招生招聘">Join Us</a>
+        {% endif %}
         <a href="/cv/" class="swiss-header__link" data-lang-en="CV" data-lang-zh="简历">CV</a>
         <button class="swiss-header__lang" id="langToggle" data-lang="en">中</button>
       </nav>
